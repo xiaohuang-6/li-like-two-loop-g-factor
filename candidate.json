@@ -1,0 +1,37 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-015584",
+  "problem_short_id": "PC-15584",
+  "submission_type": "partial_baseline_audit",
+  "scope_warning": "Dataset computes exact point-Coulomb Dirac 2s quantities and the one-loop Uehling virial estimator only; it contains no two-loop QED diagrams, no one-loop self-energy, no Wichmann-Kroll term, and no finite nuclear size.",
+  "parameters": {
+    "alpha_inv": 137.035999,
+    "grid_points_per_file": 128,
+    "total_rows": 768,
+    "Z_max": [82, 92],
+    "quadrature_orders": [128, 256, 512],
+    "u_max": 22.0
+  },
+  "exact_small_z_coefficients": {
+    "Uehling_E_leading": "-4/15",
+    "Uehling_E_next": "5*pi/48",
+    "Uehling_g_vir_leading": "-16/15",
+    "Uehling_g_vir_next": "5*pi/9"
+  },
+  "verified_endpoints_N512": {
+    "Z82": {
+      "E": 0.949002177786572,
+      "g0": 1.932002903715430,
+      "Uehling_E": -1.658709860175175e-05,
+      "Uehling_g_vir": -4.826548287188482e-05,
+      "max_virial_error": 3.885780586188048e-16
+    },
+    "Z92": {
+      "E": 0.933041967605863,
+      "g0": 1.910722623474484,
+      "Uehling_E": -3.387328852019717e-05,
+      "Uehling_g_vir": -9.330696332836802e-05,
+      "max_virial_error": 6.661338147750939e-16
+    }
+  }
+}

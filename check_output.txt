@@ -1,0 +1,17 @@
+PC-015584 VERIFICATION SUMMARY
+exact_series_checked: E_2s and g_D(2s) through z^8 = PASS
+rows_verified: 768
+max_E_err_vs_decimal50: 1.110e-16
+max_g0_err_vs_decimal50: 4.441e-16
+max_virial_error_Z82: 3.886e-16
+max_virial_error_Z92: 6.661e-16
+max_GL128_dE_rel_err: 4.530e-14
+max_GL128_dg_rel_err: 4.562e-14
+small_z_j0_dE_coeff: -0.26518588 (limit -4/15 = -0.26666667)
+small_z_j0_dg_coeff: -1.05871309 (limit -16/15 = -1.06666667)
+conv_Z82: dE_128_256=4.698e-15 dE_256_512=6.439e-14 dg_128_256=5.272e-15 dg_256_512=6.590e-14
+conv_Z92: dE_128_256=4.882e-15 dE_256_512=6.522e-14 dg_128_256=5.485e-15 dg_256_512=6.627e-14
+Z82_N512_endpoint: E=0.949002177786572 g0=1.932002903715430 dE_U=-1.658709860175175e-05 dg_U=-4.826548287188482e-05
+Z92_N512_endpoint: E=0.933041967605863 g0=1.910722623474484 dE_U=-3.387328852019717e-05 dg_U=-9.330696332836802e-05
+tamper_tests: 12/12 rejected
+STATUS: PASS
